@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/FOUNDER-VAIBHAV_PANDEY-7c3aed?style=for-the-badge&amp;labelColor=0d1117" alt="Founder Vaibhav Pandey" />
-  <img src="https://img.shields.io/badge/STUDIO-CASSIUS_STUDIO_(EST._2024)-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio" />
+  <img src="https://img.shields.io/badge/STUDIO-CASSIUS_STUDIO_(EST._2026)-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio" />
   <img src="https://img.shields.io/badge/AIR_GAPPED-127.0.0.1_ONLY-10b981?style=for-the-badge&amp;labelColor=0d1117" alt="Air-Gapped Loopback Only" />
   <img src="https://img.shields.io/badge/PLATFORM-LINUX_%7C_MACOS_%7C_WINDOWS_%7C_TERMUX-3b82f6?style=for-the-badge&amp;labelColor=0d1117" alt="Cross-Platform" />
   <img src="https://img.shields.io/badge/LICENSE-SOURCE_AVAILABLE-f59e0b?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio Source-Available License" />
@@ -270,7 +270,7 @@ Full reference available in [`audit_cheatsheet.md`](audit_cheatsheet.md) or via 
 
 ## About Cassius Studio &amp; Founder
 
-**[Cassius Studio](https://cassiusstudio.in)** (*Est. 2024 • Boutique Digital Laboratory*) is founded and directed by **Vaibhav Pandey**, a creative technologist and distributed systems architect bridging obsessive 3D visual aesthetics, GPU shaders, low-latency cross-platform applications, and autonomous enterprise AI models.
+**[Cassius Studio](https://cassiusstudio.in)** (*Est. 2026 • Boutique Digital Laboratory*) is founded and directed by **Vaibhav Pandey**, a creative technologist and distributed systems architect bridging obsessive 3D visual aesthetics, GPU shaders, low-latency cross-platform applications, and autonomous enterprise AI models.
 
 - **Three Core Pillars:**
   1. **3D &amp; Spatial Web Platforms:** Custom WebGL/GLSL shaders, Three.js scenes, Next.js 15, and sub-50ms edge performance (*Zero-Jank Spatial Craft*).

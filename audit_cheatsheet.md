@@ -1,6 +1,6 @@
 # `alpha-cassius/sentinel-sec` — Air-Gapped SecOps Audit Cheatsheet
 
-> **Cassius Studio (`cassiusstudio.in`, Est. 2024) • Founded by Vaibhav Pandey • 100% Local Loopback (`127.0.0.1`)**
+> **Cassius Studio (`cassiusstudio.in`, Est. 2026) • Founded by Vaibhav Pandey • 100% Local Loopback (`127.0.0.1`)**
 
 ## 1. Core CLI & Autonomous Agent Commands
 
