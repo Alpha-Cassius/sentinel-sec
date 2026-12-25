@@ -4,19 +4,22 @@
 
 <h1>alpha-cassius/sentinel-sec</h1>
 
-<p><strong>An air-gapped, neuro-symbolic SecOps agent for vulnerability triage, OWASP Top 10 &amp; bug auditing, Dockerfile sandboxing, IaC checks, and Linux kernel hardening — Powered by Cassius Studio.</strong></p>
+<p><strong>An air-gapped, deterministic SecOps AI agent for vulnerability triage, OWASP Top 10 &amp; bug auditing, Dockerfile sandboxing, IaC checks, and Linux kernel hardening — built by <a href="https://cassiusstudio.in">Cassius Studio</a> under its <em>Deterministic AI Architecture</em> pillar.</strong></p>
 
 <p>
-  <img src="https://img.shields.io/badge/AUTHOR-VAIBHAV_PANDEY-7c3aed?style=for-the-badge&amp;labelColor=0d1117" alt="Author Vaibhav Pandey" />
-  <img src="https://img.shields.io/badge/STUDIO-CASSIUS_STUDIO-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio" />
+  <img src="https://img.shields.io/badge/FOUNDER-VAIBHAV_PANDEY-7c3aed?style=for-the-badge&amp;labelColor=0d1117" alt="Founder Vaibhav Pandey" />
+  <img src="https://img.shields.io/badge/STUDIO-CASSIUS_STUDIO_(EST._2024)-22d3ee?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio" />
   <img src="https://img.shields.io/badge/AIR_GAPPED-127.0.0.1_ONLY-10b981?style=for-the-badge&amp;labelColor=0d1117" alt="Air-Gapped Loopback Only" />
   <img src="https://img.shields.io/badge/PLATFORM-LINUX_%7C_MACOS_%7C_WINDOWS_%7C_TERMUX-3b82f6?style=for-the-badge&amp;labelColor=0d1117" alt="Cross-Platform" />
   <img src="https://img.shields.io/badge/LICENSE-SOURCE_AVAILABLE-f59e0b?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio Source-Available License" />
 </p>
 
 <p>
-  <a href="#why-it-was-built--problems-solved">
-    <img src="https://img.shields.io/badge/WHY_SENTINEL--SEC-007AFF?style=for-the-badge&amp;labelColor=0d1117" alt="Why Sentinel-Sec" />
+  <a href="https://cassiusstudio.in">
+    <img src="https://img.shields.io/badge/CASSIUSSTUDIO.IN-0ea5e9?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio Website" />
+  </a>
+  <a href="https://cassiusstudio.in/store.html">
+    <img src="https://img.shields.io/badge/STORE_%26_SERVICES-7c3aed?style=for-the-badge&amp;labelColor=0d1117" alt="Cassius Studio Store" />
   </a>
   <a href="#verified-benchmarks--graphical-proof">
     <img src="https://img.shields.io/badge/BENCHMARKS_(100%25_HYBRID)-10b981?style=for-the-badge&amp;labelColor=0d1117" alt="Benchmarks" />
@@ -262,6 +265,18 @@ Full reference available in [`audit_cheatsheet.md`](audit_cheatsheet.md) or via 
 - **Severity & SLA Matrix:** P0 (CISA KEV / EPSS &ge; 50%), P1 (SQLi/CMDi/SSRF/Privileged container), P2 (`sysctl`/KSPP/timeouts), P3 (defense-in-depth).
 - **Suppressions:** Add `# sentinel-sec: ignore` inline or glob patterns in `.sentinelignore`.
 - **Docker Runtime Isolation:** `--cap-drop=ALL --security-opt=no-new-privileges:true --security-opt seccomp=seccomp.json --read-only`.
+
+---
+
+## About Cassius Studio &amp; Founder
+
+**[Cassius Studio](https://cassiusstudio.in)** (*Est. 2024 • Boutique Digital Laboratory*) is founded and directed by **Vaibhav Pandey**, a creative technologist and distributed systems architect bridging obsessive 3D visual aesthetics, GPU shaders, low-latency cross-platform applications, and autonomous enterprise AI models.
+
+- **Three Core Pillars:**
+  1. **3D &amp; Spatial Web Platforms:** Custom WebGL/GLSL shaders, Three.js scenes, Next.js 15, and sub-50ms edge performance (*Zero-Jank Spatial Craft*).
+  2. **Autonomous AI Models &amp; Deterministic AI Architecture:** Fine-tuned open weights, multi-agent swarms, hybrid dense/sparse RAG, and private on-premise deployments with rigorous validation loops that eliminate hallucinations — the exact philosophy behind `alpha-cassius/sentinel-sec`.
+  3. **Native Android &amp; Desktop Apps:** Native Jetpack Compose / Kotlin Coroutines for mobile alongside lightweight Rust/Tauri desktop runtimes (*Native Native Native*).
+- **Ecosystem &amp; Links:** [cassiusstudio.in](https://cassiusstudio.in) • [Store &amp; Services](https://cassiusstudio.in/store.html) • [Achievements](https://cassiusstudio.in/achievements.html) • [Programs &amp; Fellowships](https://cassiusstudio.in/programs.html) • [Verify Certificates](https://cassiusstudio.in/verify.html) • [Contact](https://cassiusstudio.in/contact.html) • [GitHub @Alpha-Cassius](https://github.com/Alpha-Cassius) • [LinkedIn](https://www.linkedin.com/in/vaibhav-pandey-vp) • [Instagram @cassiusstudioofficial](https://instagram.com/cassiusstudioofficial) • [Buy Me a Coffee](https://buymeacoffee.com/alphacassius)
 
 ---
 
