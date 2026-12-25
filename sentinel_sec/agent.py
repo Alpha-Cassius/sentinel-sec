@@ -28,7 +28,7 @@ from sentinel_sec.config import MODEL_NAME
 from sentinel_sec.llm import query_ollama_structured, retrieve_context
 from sentinel_sec.sysenv import detect_host_profile
 
-AGENT_SYSTEM_PROMPT = f"""You are alpha-cassius/sentinel-sec Autonomous SecOps Agent (v{__version__}), created by {__creator__} for {__company__}.
+AGENT_SYSTEM_PROMPT = f"""You are cassiusstudio/sentinel-sec Autonomous SecOps Agent (v{__version__}), created by {__creator__} for {__company__}.
 You operate strictly air-gapped inside the target workspace using tools in a ReAct loop.
 
 Available tools (choose ONE per step):
@@ -93,7 +93,7 @@ class AgentRunResult:
 
     def to_dict(self) -> dict[str, Any]:
         return {
-            "tool": "alpha-cassius/sentinel-sec-agent",
+            "tool": "cassiusstudio/sentinel-sec-agent",
             "version": __version__,
             "company": __company__,
             "creator": __creator__,
@@ -112,7 +112,7 @@ class AgentRunResult:
 
     def to_markdown(self) -> str:
         lines = [
-            "# `alpha-cassius/sentinel-sec` Autonomous Agent Report",
+            "# `cassiusstudio/sentinel-sec` Autonomous Agent Report",
             f"- **Goal:** {self.goal}",
             f"- **Workspace:** `{self.workspace}` (`apply_mode={self.apply_mode}`)",
             f"- **Steps Executed:** {self.steps_taken} | **Findings Remaining:** {len(self.findings_after)}",

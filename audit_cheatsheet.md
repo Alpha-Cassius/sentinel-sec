@@ -1,4 +1,4 @@
-# `alpha-cassius/sentinel-sec` — Air-Gapped SecOps Audit Cheatsheet
+# `cassiusstudio/sentinel-sec` — Air-Gapped SecOps Audit Cheatsheet
 
 > **Cassius Studio (`cassiusstudio.in`, Est. 2026) • Founded by Vaibhav Pandey • 100% Local Loopback (`127.0.0.1`)**
 

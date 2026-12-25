@@ -339,12 +339,12 @@ def main() -> None:
         runs.append(eval_raw_model(raw_m, raw_tasks))
         _save_progress(runs)
 
-    print("[bench] running alpha-cassius/sentinel-sec:fast (Neuro-Symbolic 4B)...", flush=True)
-    runs.append(eval_sentinel_hybrid("alpha-cassius/sentinel-sec:fast", "alpha-cassius/sentinel-sec:fast (4B Hybrid)"))
+    print("[bench] running cassiusstudio/sentinel-sec:fast (Neuro-Symbolic 4B)...", flush=True)
+    runs.append(eval_sentinel_hybrid("cassiusstudio/sentinel-sec:fast", "cassiusstudio/sentinel-sec:fast (4B Hybrid)"))
     _save_progress(runs)
 
-    print("[bench] running alpha-cassius/sentinel-sec (Neuro-Symbolic 7B)...", flush=True)
-    runs.append(eval_sentinel_hybrid("alpha-cassius/sentinel-sec", "alpha-cassius/sentinel-sec (7B Hybrid)"))
+    print("[bench] running cassiusstudio/sentinel-sec (Neuro-Symbolic 7B)...", flush=True)
+    runs.append(eval_sentinel_hybrid("cassiusstudio/sentinel-sec", "cassiusstudio/sentinel-sec (7B Hybrid)"))
     _save_progress(runs)
 
     print(OUT_JSON.read_text(encoding="utf-8"), flush=True)

@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/logo.svg" width="136" alt="alpha-cassius/sentinel-sec Logo" />
+<img src="docs/assets/logo.svg" width="136" alt="cassiusstudio/sentinel-sec Logo" />
 
-<h1>alpha-cassius/sentinel-sec</h1>
+<h1>cassiusstudio/sentinel-sec</h1>
 
 <p><strong>An air-gapped, deterministic SecOps AI agent for vulnerability triage, OWASP Top 10 &amp; bug auditing, Dockerfile sandboxing, IaC checks, and Linux kernel hardening — built by <a href="https://cassiusstudio.in">Cassius Studio</a> under its <em>Deterministic AI Architecture</em> pillar.</strong></p>
 
@@ -44,7 +44,7 @@ Standalone local LLMs look impressive in chat, yet consistently fail real SecOps
   <thead>
     <tr>
       <th>Problem in Standalone Local Models</th>
-      <th>How <code>alpha-cassius/sentinel-sec</code> Fixes It</th>
+      <th>How <code>cassiusstudio/sentinel-sec</code> Fixes It</th>
     </tr>
   </thead>
   <tbody>
@@ -83,7 +83,7 @@ Standalone local LLMs look impressive in chat, yet consistently fail real SecOps
 ## Architecture
 
 <div align="center">
-  <img src="docs/assets/architecture.svg" alt="alpha-cassius/sentinel-sec Architecture" />
+  <img src="docs/assets/architecture.svg" alt="cassiusstudio/sentinel-sec Architecture" />
 </div>
 
 ---
@@ -118,7 +118,7 @@ All numbers below were measured directly on this test machine and recorded in [`
   </thead>
   <tbody>
     <tr>
-      <td><strong><code>alpha-cassius/sentinel-sec:fast</code></strong></td>
+      <td><strong><code>cassiusstudio/sentinel-sec:fast</code></strong></td>
       <td>Neuro-Symbolic (Analyzers + RAG + 4B Schema LLM + Verifier)</td>
       <td><strong>21 / 21</strong></td>
       <td><strong>100.0%</strong></td>
@@ -150,7 +150,7 @@ All numbers below were measured directly on this test machine and recorded in [`
 
 > **Transparent Limitations &amp; Scope Note:**
 > - Results reflect the 5-domain SecOps benchmark fixtures above (`21` checks), not general-purpose programming benchmarks or cloud frontier models.
-> - On the `15.61 GB` CPU-only ARM64 laptop, the 7B hybrid pass (`alpha-cassius/sentinel-sec` with `num_ctx 8192`) exceeded the 300s per-request HTTP read timeout when loaded after 4B, which is why `sentinel-sec env` automatically recommends the `fast` (4B) tier or `--no-llm` mode on `&le;16 GB` CPU-only devices.
+> - On the `15.61 GB` CPU-only ARM64 laptop, the 7B hybrid pass (`cassiusstudio/sentinel-sec` with `num_ctx 8192`) exceeded the 300s per-request HTTP read timeout when loaded after 4B, which is why `sentinel-sec env` automatically recommends the `fast` (4B) tier or `--no-llm` mode on `&le;16 GB` CPU-only devices.
 
 ---
 
@@ -168,14 +168,14 @@ All numbers below were measured directly on this test machine and recorded in [`
   </thead>
   <tbody>
     <tr>
-      <td><a href="Modelfile.fast"><code>Modelfile.fast</code></a> (<code>alpha-cassius/sentinel-sec:fast</code>)</td>
+      <td><a href="Modelfile.fast"><code>Modelfile.fast</code></a> (<code>cassiusstudio/sentinel-sec:fast</code>)</td>
       <td><code>gemma3:4b</code></td>
       <td>4B (~3.1 GB RAM)</td>
       <td>8,192</td>
       <td>16 GB laptops, ARM64 CPU, Android Termux</td>
     </tr>
     <tr>
-      <td><a href="Modelfile"><code>Modelfile</code></a> (<code>alpha-cassius/sentinel-sec</code>)</td>
+      <td><a href="Modelfile"><code>Modelfile</code></a> (<code>cassiusstudio/sentinel-sec</code>)</td>
       <td><code>qwen2.5-coder:7b</code></td>
       <td>7B (~4.7 GB RAM)</td>
       <td>8,192</td>
@@ -193,11 +193,11 @@ All numbers below were measured directly on this test machine and recorded in [`
 
 ```powershell
 # Register locally in Ollama
-ollama create alpha-cassius/sentinel-sec -f Modelfile
-ollama create alpha-cassius/sentinel-sec:fast -f Modelfile.fast
+ollama create cassiusstudio/sentinel-sec -f Modelfile
+ollama create cassiusstudio/sentinel-sec:fast -f Modelfile.fast
 
 # Interactive chat directly in Ollama
-ollama run alpha-cassius/sentinel-sec:fast
+ollama run cassiusstudio/sentinel-sec:fast
 ```
 
 ---
@@ -274,7 +274,7 @@ Full reference available in [`audit_cheatsheet.md`](audit_cheatsheet.md) or via 
 
 - **Three Core Pillars:**
   1. **3D &amp; Spatial Web Platforms:** Custom WebGL/GLSL shaders, Three.js scenes, Next.js 15, and sub-50ms edge performance (*Zero-Jank Spatial Craft*).
-  2. **Autonomous AI Models &amp; Deterministic AI Architecture:** Fine-tuned open weights, multi-agent swarms, hybrid dense/sparse RAG, and private on-premise deployments with rigorous validation loops that eliminate hallucinations — the exact philosophy behind `alpha-cassius/sentinel-sec`.
+  2. **Autonomous AI Models &amp; Deterministic AI Architecture:** Fine-tuned open weights, multi-agent swarms, hybrid dense/sparse RAG, and private on-premise deployments with rigorous validation loops that eliminate hallucinations — the exact philosophy behind `cassiusstudio/sentinel-sec`.
   3. **Native Android &amp; Desktop Apps:** Native Jetpack Compose / Kotlin Coroutines for mobile alongside lightweight Rust/Tauri desktop runtimes (*Native Native Native*).
 - **Ecosystem &amp; Links:** [cassiusstudio.in](https://cassiusstudio.in) • [Store &amp; Services](https://cassiusstudio.in/store.html) • [Achievements](https://cassiusstudio.in/achievements.html) • [Programs &amp; Fellowships](https://cassiusstudio.in/programs.html) • [Verify Certificates](https://cassiusstudio.in/verify.html) • [Contact](https://cassiusstudio.in/contact.html) • [GitHub @Alpha-Cassius](https://github.com/Alpha-Cassius) • [LinkedIn](https://www.linkedin.com/in/vaibhav-pandey-vp) • [Instagram @cassiusstudioofficial](https://instagram.com/cassiusstudioofficial) • [Buy Me a Coffee](https://buymeacoffee.com/alphacassius)
 

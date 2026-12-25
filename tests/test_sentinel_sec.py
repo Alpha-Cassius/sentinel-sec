@@ -1,4 +1,4 @@
-"""Automated offline verification & superiority benchmark suite for alpha-cassius/sentinel-sec."""
+"""Automated offline verification & superiority benchmark suite for cassiusstudio/sentinel-sec."""
 
 from __future__ import annotations
 

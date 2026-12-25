@@ -108,7 +108,7 @@ def _append_skill_sft(records: list[tuple[str, str, str, str, str, str]], skill_
     """Export learned skill chunks to train/learned_skills_sft.jsonl for future fine-tuning."""
     LEARNED_SFT_PATH.parent.mkdir(parents=True, exist_ok=True)
     system_prompt = (
-        "You are alpha-cassius/sentinel-sec, an air-gapped SecOps assistant. "
+        "You are cassiusstudio/sentinel-sec, an air-gapped SecOps assistant. "
         "Cite exact skill references when answering."
     )
     existing: list[str] = []

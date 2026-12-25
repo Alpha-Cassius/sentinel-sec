@@ -185,7 +185,7 @@ def render_structured_markdown(
     return "\n".join(lines).rstrip() + "\n"
 
 
-def to_sarif(findings: list[Finding], tool_name: str = "alpha-cassius/sentinel-sec") -> dict[str, Any]:
+def to_sarif(findings: list[Finding], tool_name: str = "cassiusstudio/sentinel-sec") -> dict[str, Any]:
     """Export findings as SARIF v2.1.0 for IDE & CI/CD security tabs."""
     sev_to_level = {"CRITICAL": "error", "HIGH": "error", "MEDIUM": "warning", "LOW": "note", "INFO": "note"}
     rules_map: dict[str, dict[str, Any]] = {}
@@ -252,7 +252,7 @@ def _build_structured_dict(
         enriched_findings.append(d)
 
     payload: dict[str, Any] = {
-        "tool": "alpha-cassius/sentinel-sec",
+        "tool": "cassiusstudio/sentinel-sec",
         "version": __version__,
         "company": __company__,
         "creator": __creator__,
@@ -338,7 +338,7 @@ th{{background:#1e293b}} .badge{{padding:2px 8px;border-radius:4px;font-weight:7
 code{{background:#1e293b;padding:1px 5px;border-radius:4px}}
 </style></head><body>
 <h1>{html.escape(title)}</h1>
-<p><b>Tool:</b> alpha-cassius/sentinel-sec v{html.escape(__version__)} &bull; <b>Company:</b> {html.escape(__company__)} &bull; <b>Creator:</b> {html.escape(__creator__)}</p>
+<p><b>Tool:</b> cassiusstudio/sentinel-sec v{html.escape(__version__)} &bull; <b>Company:</b> {html.escape(__company__)} &bull; <b>Creator:</b> {html.escape(__creator__)}</p>
 <p><b>Host:</b> {html.escape(host_summary or 'Air-gapped localhost')}</p>
 <p><b>Findings:</b> {len(sorted_f)} (Critical: {counts['CRITICAL']}, High: {counts['HIGH']}, Medium: {counts['MEDIUM']}, Low: {counts['LOW']})</p>
 {f'<p><b>Assessment:</b> {summary_txt}</p>' if summary_txt else ''}

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Cross-platform installer for alpha-cassius/sentinel-sec (Linux, macOS Apple/Intel, Android Termux)
+# Cross-platform installer for cassiusstudio/sentinel-sec (Linux, macOS Apple/Intel, Android Termux)
 set -euo pipefail
 
-echo "[Cassius Studio] Installing alpha-cassius/sentinel-sec..."
+echo "[Cassius Studio] Installing cassiusstudio/sentinel-sec..."
 OS_NAME="$(uname -s)"
 if [ -n "${TERMUX_VERSION:-}" ]; then
   echo "Detected Android Termux environment."
@@ -18,8 +18,8 @@ python3 -m pip install -e .
 
 if command -v ollama >/dev/null 2>&1; then
   echo "Registering Ollama models..."
-  [ -f Modelfile ] && ollama create alpha-cassius/sentinel-sec -f Modelfile || true
-  [ -f Modelfile.fast ] && ollama create alpha-cassius/sentinel-sec:fast -f Modelfile.fast || true
+  [ -f Modelfile ] && ollama create cassiusstudio/sentinel-sec -f Modelfile || true
+  [ -f Modelfile.fast ] && ollama create cassiusstudio/sentinel-sec:fast -f Modelfile.fast || true
 else
   echo "Ollama not found in PATH. Install from https://ollama.com to enable LLM synthesis; --no-llm audits already work."
 fi

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>alpha-cassius/sentinel-sec — Cassius Studio</title>
+  <title>cassiusstudio/sentinel-sec — Cassius Studio</title>
   <style>
     :root {
       --bg: #0d1117; --card: #161b22; --border: #30363d; --fg: #e6edf3;
@@ -38,7 +38,7 @@
   <div class="wrap">
     <section class="hero">
       <img src="assets/logo.svg" alt="sentinel-sec logo" />
-      <h1>alpha-cassius/sentinel-sec</h1>
+      <h1>cassiusstudio/sentinel-sec</h1>
       <p class="subtitle">
         Air-gapped, deterministic SecOps AI agent for vulnerability triage, OWASP Top 10 &amp; bug auditing,
         Dockerfile sandboxing, IaC analysis, and Linux kernel hardening — built by
@@ -72,7 +72,7 @@
     <table>
       <thead><tr><th>System</th><th>Mode</th><th>Score</th><th>Accuracy</th><th>Time</th></tr></thead>
       <tbody>
-        <tr><td><code>alpha-cassius/sentinel-sec:fast</code></td><td>Neuro-Symbolic (Analyzers + RAG + 4B LLM)</td><td><strong>21 / 21</strong></td><td><strong>100.0%</strong></td><td>915.96s</td></tr>
+        <tr><td><code>cassiusstudio/sentinel-sec:fast</code></td><td>Neuro-Symbolic (Analyzers + RAG + 4B LLM)</td><td><strong>21 / 21</strong></td><td><strong>100.0%</strong></td><td>915.96s</td></tr>
         <tr><td><code>sentinel-sec --no-llm</code></td><td>Deterministic Analyzers + Global KB</td><td><strong>20 / 21</strong></td><td><strong>95.2%</strong></td><td><strong>0.049s</strong></td></tr>
         <tr><td><code>qwen2.5-coder:7b</code></td><td>Standalone Raw Ollama 7B</td><td>17 / 21</td><td>81.0%</td><td>397.77s</td></tr>
         <tr><td><code>gemma3:4b</code></td><td>Standalone Raw Ollama 4B</td><td>13 / 21</td><td>61.9%</td><td>260.34s</td></tr>
@@ -88,7 +88,7 @@ python -m sentinel_sec audit-app . --no-llm --format md --sarif audit.sarif
 python -m sentinel_sec agent . --fast --apply
 python -m sentinel_sec learn ./runbook.md --skill internal-soc --no-embed
 python -m sentinel_sec gen-seccomp --out seccomp.json
-ollama run alpha-cassius/sentinel-sec:fast</code></pre>
+ollama run cassiusstudio/sentinel-sec:fast</code></pre>
 
     <h2>About Cassius Studio &amp; Vaibhav Pandey</h2>
     <div class="grid">

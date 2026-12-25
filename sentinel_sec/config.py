@@ -1,4 +1,4 @@
-"""Configuration and air-gap enforcement for alpha-cassius/sentinel-sec."""
+"""Configuration and air-gap enforcement for cassiusstudio/sentinel-sec."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ INDEX_DIR = DATA_DIR / "index"
 KB_DB_PATH = INDEX_DIR / "sentinel_kb.db"
 
 DEFAULT_OLLAMA_HOST = "http://127.0.0.1:11434"
-MODEL_NAME = "alpha-cassius/sentinel-sec"
+MODEL_NAME = "cassiusstudio/sentinel-sec"
 EMBED_MODEL = "nomic-embed-text:latest"
 
 ALLOWED_LOCAL_HOSTS = {"127.0.0.1", "localhost", "::1"}

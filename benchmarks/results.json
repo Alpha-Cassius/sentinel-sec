@@ -123,7 +123,7 @@
       }
     },
     {
-      "model": "alpha-cassius/sentinel-sec:fast (4B Hybrid)",
+      "model": "cassiusstudio/sentinel-sec:fast (4B Hybrid)",
       "mode": "neuro_symbolic_rag_plus_llm",
       "total_score": 21,
       "total_max": 21,

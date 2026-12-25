@@ -1,4 +1,4 @@
-"""CLI entrypoints for alpha-cassius/sentinel-sec air-gapped security auditing."""
+"""CLI entrypoints for cassiusstudio/sentinel-sec air-gapped security auditing."""
 
 from __future__ import annotations
 
@@ -535,7 +535,7 @@ def cmd_install_hook(args: argparse.Namespace) -> int:
     hook_path = hooks_dir / "pre-commit"
     hook_script = (
         "#!/usr/bin/env sh\n"
-        "# Installed by alpha-cassius/sentinel-sec (Cassius Studio)\n"
+        "# Installed by cassiusstudio/sentinel-sec (Cassius Studio)\n"
         "set -e\n"
         'STAGED=$(git diff --cached --name-only --diff-filter=ACM)\n'
         '[ -z "$STAGED" ] && exit 0\n'
