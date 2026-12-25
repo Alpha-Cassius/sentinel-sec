@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290">
+  <rect width="920" height="290" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" fill="#f0f6fc" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">
+    alpha-cassius/sentinel-sec — Air-Gapped Neuro-Symbolic Architecture (127.0.0.1 Only)
+  </text>
+
+  <!-- Box 1: Input -->
+  <rect x="28" y="66" width="185" height="165" rx="10" fill="#161b22" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="120" y="92" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">1. Local Code &amp; Ops</text>
+  <text x="42" y="118" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Python/JS/Go/App</text>
+  <text x="42" y="138" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Dockerfile &amp; K8s/TF</text>
+  <text x="42" y="158" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- sysctl / .config</text>
+  <text x="42" y="178" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Lockfiles &amp; CVEs</text>
+  <text x="42" y="206" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Zero outbound upload</text>
+
+  <path d="M213 148 L242 148" stroke="#8b949e" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Box 2: Deterministic -->
+  <rect x="245" y="66" width="205" height="165" rx="10" fill="#161b22" stroke="#10b981" stroke-width="1.5"/>
+  <text x="347" y="92" text-anchor="middle" fill="#10b981" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">2. Deterministic Engine</text>
+  <text x="259" y="118" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- AST Taint &amp; Bug Finder</text>
+  <text x="259" y="138" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Entropy Secret Scan</text>
+  <text x="259" y="158" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Docker / KSPP Hardener</text>
+  <text x="259" y="178" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- OSV + KEV + EPSS Match</text>
+  <text x="259" y="206" fill="#79c0ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">Sub-second precision</text>
+
+  <path d="M450 148 L479 148" stroke="#8b949e" stroke-width="2"/>
+
+  <!-- Box 3: Hybrid RAG -->
+  <rect x="482" y="66" width="195" height="165" rx="10" fill="#161b22" stroke="#a371f7" stroke-width="1.5"/>
+  <text x="579" y="92" text-anchor="middle" fill="#d2a8ff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3. Offline Hybrid RAG</text>
+  <text x="496" y="118" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- 10,350 FTS5 Chunks</text>
+  <text x="496" y="138" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- 434,330 EPSS Scores</text>
+  <text x="496" y="158" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- 282,055 OSV Advisories</text>
+  <text x="496" y="178" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- User-Learned Skills</text>
+  <text x="496" y="206" fill="#d2a8ff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">nomic-embed + RRF</text>
+
+  <path d="M677 148 L706 148" stroke="#8b949e" stroke-width="2"/>
+
+  <!-- Box 4: Local Agent & Verifier -->
+  <rect x="709" y="66" width="185" height="165" rx="10" fill="#161b22" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="801" y="92" text-anchor="middle" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">4. ReAct + Verifier</text>
+  <text x="723" y="118" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Ollama 4B / 7B / 12B</text>
+  <text x="723" y="138" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Schema JSON Output</text>
+  <text x="723" y="158" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- Closed-Loop Patch Check</text>
+  <text x="723" y="178" fill="#c9d1d9" font-family="Consolas, monospace" font-size="11">- 7 Formats + SARIF 2.1</text>
+  <text x="723" y="206" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600">127.0.0.1 Loopback Lock</text>
+
+  <text x="460" y="266" text-anchor="middle" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+    Cassius Studio • Created by Vaibhav Pandey • 5-Mindset Defensive Lens (Hacker, Cracker, Programmer, Vibe Coder, Common Man)
+  </text>
+</svg>

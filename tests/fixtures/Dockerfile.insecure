@@ -1,0 +1,7 @@
+FROM python:latest
+ENV API_SECRET=hardcoded_build_secret_value
+ADD https://example.com/bootstrap.sh /tmp/bootstrap.sh
+RUN curl -sSL https://example.com/install.sh | bash && chmod 777 /app
+COPY . /app
+EXPOSE 22 8000
+CMD ["python", "/app/vuln_app.py"]

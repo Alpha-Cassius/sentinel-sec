@@ -1,0 +1,18 @@
+# Proprietary training datasets, curation pipelines, and local runtime DBs (not published)
+data/
+train/
+scripts/fetch_data.py
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.sentinel.bak
+*.tmp_*
+.tmp_*
+.live_agent_ws/

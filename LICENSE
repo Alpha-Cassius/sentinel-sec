@@ -1,0 +1,33 @@
+Cassius Studio Source-Available Usage License
+Copyright (c) 2026 Vaibhav Pandey — Cassius Studio. All Rights Reserved.
+
+Project: alpha-cassius/sentinel-sec
+Creator & Founder: Vaibhav Pandey
+Organization: Cassius Studio
+
+GRANT OF PERMISSION (READ & USE):
+Permission is hereby granted, free of charge, to any individual or organization
+to view, read, download, install, and execute this software locally for internal
+air-gapped security auditing, vulnerability triage, and system hardening.
+
+RESTRICTIONS:
+Without prior explicit written permission from Vaibhav Pandey (Cassius Studio),
+you may NOT:
+1. Redistribute, sell, sublicense, or host this software or its derivative works
+   as a commercial product or managed cloud service.
+2. Rebrand, remove attribution to Cassius Studio / Vaibhav Pandey, or claim
+   authorship of the software, Modelfiles, or benchmarks.
+3. Reverse-engineer, scrape, or republish proprietary training datasets or
+   model weights for competing redistribution.
+
+THIRD-PARTY DATA & MODEL ATTRIBUTIONS:
+This tool integrates or references public security standards and open datasets
+under their respective upstream licenses and terms, including OWASP CheatSheetSeries
+& ASVS/WSTG, MITRE CWE & CAPEC, CISA KEV, FIRST EPSS, OSV.dev, Semgrep Rules,
+Aqua Trivy Checks, Docker Bench for Security, kconfig-hardened-check, Lynis,
+GTFOBins, and Ollama base models (Qwen2.5-Coder, Gemma 3, Mistral-NeMo).
+
+DISCLAIMER:
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. SECURITY FINDINGS DO NOT GUARANTEE COMPLETE ABSENCE OF VULNERABILITIES;
+ALWAYS VALIDATE PATCHES IN STAGING BEFORE PRODUCTION DEPLOYMENT.

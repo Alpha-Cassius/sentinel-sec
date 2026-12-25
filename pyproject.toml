@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel-sec"
+version = "1.1.0"
+description = "Air-gapped SecOps RAG + deterministic auditing + QLoRA fine-tuning pipeline for alpha-cassius/sentinel-sec"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "packaging>=24.0",
+    "PyYAML>=6.0",
+    "requests>=2.31",
+]
+
+[project.scripts]
+sentinel-sec = "sentinel_sec.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sentinel_sec*"]

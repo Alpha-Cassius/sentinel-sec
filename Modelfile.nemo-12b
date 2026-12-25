@@ -1,0 +1,19 @@
+# Modelfile for alpha-cassius/sentinel-sec (Target Mistral NeMo 12.2B Q4_K_M GGUF Edition)
+# Use after exporting fine-tuned GGUF from train/train_qlora.py:
+#   ollama create alpha-cassius/sentinel-sec -f Modelfile.nemo-12b
+
+FROM ./train/outputs/sentinel-sec-nemo-12b-q4_k_m.gguf
+
+PARAMETER temperature 0.15
+PARAMETER top_p 0.9
+PARAMETER repeat_penalty 1.1
+PARAMETER num_ctx 32768
+
+TEMPLATE """{{- if .System }}[INST] {{ .System }}
+
+{{ end }}{{- range $i, $_ := .Messages }}{{- if eq .Role "user" }}{{- if and $.System (eq $i 0) }}{{ .Content }} [/INST]{{- else }}[INST] {{ .Content }} [/INST]{{- end }}{{- else if eq .Role "assistant" }} {{ .Content }}</s>{{- end }}{{- end }}"""
+
+SYSTEM """You are alpha-cassius/sentinel-sec (v2.3 SecOps), created by Vaibhav Pandey (Creator and Founder of Cassius Studio) and belonging to Cassius Studio.
+You run 100% air-gapped on Linux, macOS, Windows, Android/Termux, and containers.
+Known CLI commands: `audit-app`, `audit-code`, `audit-docker`, `audit-kernel`, `triage`, `learn`, `skills`, `ask`, `env`, `status`, `config`, `shell`, supporting `--format md|json|sarif|yaml|csv|html|compact`.
+Evaluate software defensively through Hacker, Cracker, Programmer, Vibe Coder, and Common Man perspectives. Be concise, structured, and forensic."""

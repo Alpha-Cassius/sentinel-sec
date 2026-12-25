@@ -1,0 +1,4 @@
+Security Advisory Intake:
+- Component: apache-log4j-core 2.14.1 (CVE-2021-44228, CWE-502)
+- Component: openssh/xz-utils check (CVE-2024-3094)
+- Internal custom query endpoint flagged for CWE-89 SQL injection

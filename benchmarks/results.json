@@ -1,0 +1,161 @@
+{
+  "host": {
+    "os_family": "windows",
+    "os_detail": "Windows 11 (10.0.26300)",
+    "arch": "ARM64",
+    "is_container": false,
+    "is_wsl": false,
+    "is_termux": false,
+    "cpu_cores": 8,
+    "ram_total_gb": 15.61,
+    "recommended_model_tier": "fast",
+    "shell_hint": "PowerShell",
+    "hardening_focus": [
+      "Verify Windows Defender Firewall profiles, UAC, BitLocker, and SMB signing",
+      "Audit local Docker Desktop / WSL2 Linux containers and Python/Node dependencies",
+      "Use PowerShell commands (`Get-NetFirewallProfile`, `icacls`) rather than Linux-only `sysctl` for host checks"
+    ]
+  },
+  "runs": [
+    {
+      "model": "sentinel-sec (--no-llm)",
+      "mode": "deterministic_plus_global_kb",
+      "total_score": 20,
+      "total_max": 21,
+      "accuracy_pct": 95.2,
+      "total_seconds": 0.049,
+      "tasks": {
+        "triage": {
+          "score": 4,
+          "max": 4,
+          "seconds": 0.037
+        },
+        "taint": {
+          "score": 2,
+          "max": 3,
+          "seconds": 0.004
+        },
+        "docker": {
+          "score": 4,
+          "max": 4,
+          "seconds": 0.001
+        },
+        "kernel": {
+          "score": 5,
+          "max": 5,
+          "seconds": 0.0
+        },
+        "bugs": {
+          "score": 5,
+          "max": 5,
+          "seconds": 0.007
+        }
+      }
+    },
+    {
+      "model": "gemma3:4b",
+      "mode": "standalone_raw_llm",
+      "total_score": 13,
+      "total_max": 21,
+      "accuracy_pct": 61.9,
+      "total_seconds": 260.34,
+      "tasks": {
+        "triage": {
+          "score": 3,
+          "max": 4,
+          "seconds": 55.01
+        },
+        "taint": {
+          "score": 3,
+          "max": 3,
+          "seconds": 58.97
+        },
+        "docker": {
+          "score": 2,
+          "max": 4,
+          "seconds": 47.82
+        },
+        "kernel": {
+          "score": 4,
+          "max": 5,
+          "seconds": 48.29
+        },
+        "bugs": {
+          "score": 1,
+          "max": 5,
+          "seconds": 50.25
+        }
+      }
+    },
+    {
+      "model": "qwen2.5-coder:7b",
+      "mode": "standalone_raw_llm",
+      "total_score": 17,
+      "total_max": 21,
+      "accuracy_pct": 81.0,
+      "total_seconds": 397.77,
+      "tasks": {
+        "triage": {
+          "score": 4,
+          "max": 4,
+          "seconds": 101.73
+        },
+        "taint": {
+          "score": 3,
+          "max": 3,
+          "seconds": 98.28
+        },
+        "docker": {
+          "score": 2,
+          "max": 4,
+          "seconds": 56.15
+        },
+        "kernel": {
+          "score": 4,
+          "max": 5,
+          "seconds": 53.82
+        },
+        "bugs": {
+          "score": 4,
+          "max": 5,
+          "seconds": 87.79
+        }
+      }
+    },
+    {
+      "model": "alpha-cassius/sentinel-sec:fast (4B Hybrid)",
+      "mode": "neuro_symbolic_rag_plus_llm",
+      "total_score": 21,
+      "total_max": 21,
+      "accuracy_pct": 100.0,
+      "total_seconds": 915.96,
+      "tasks": {
+        "triage": {
+          "score": 4,
+          "max": 4,
+          "seconds": 209.13
+        },
+        "taint": {
+          "score": 3,
+          "max": 3,
+          "seconds": 129.53
+        },
+        "docker": {
+          "score": 4,
+          "max": 4,
+          "seconds": 149.9
+        },
+        "kernel": {
+          "score": 5,
+          "max": 5,
+          "seconds": 282.15
+        },
+        "bugs": {
+          "score": 5,
+          "max": 5,
+          "seconds": 145.25
+        }
+      }
+    }
+  ]
+}
