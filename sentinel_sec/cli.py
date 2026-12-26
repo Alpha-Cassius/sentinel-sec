@@ -399,7 +399,11 @@ def cmd_ask(args: argparse.Namespace) -> int:
         # Vision capability is provided by the multimodal :fast (Gemma 3 4B) edition
         active_model = f"{MODEL_NAME}:fast"
 
-    prompt = build_ask_prompt(q, chunks)
+    prompt = (
+        f"Analyze the attached image carefully and answer strictly from what is visible in the image:\n{q}"
+        if images
+        else build_ask_prompt(q, chunks)
+    )
     if fmt == "json":
         ans = query_ollama_structured(prompt, model=active_model, schema=ASK_JSON_SCHEMA, images=images)
         ans["citations"] = cites
