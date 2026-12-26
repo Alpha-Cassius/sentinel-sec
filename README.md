@@ -169,10 +169,10 @@ All numbers below were measured directly on this test machine and recorded in [`
   <tbody>
     <tr>
       <td><a href="Modelfile.fast"><code>Modelfile.fast</code></a> (<code>cassiusstudio/sentinel-sec:fast</code>)</td>
-      <td><code>gemma3:4b</code></td>
-      <td>4B (~3.1 GB RAM)</td>
+      <td><code>gemma3:4b</code> (Text + Vision)</td>
+      <td>4.3B (~3.3 GB RAM)</td>
       <td>8,192</td>
-      <td>16 GB laptops, ARM64 CPU, Android Termux</td>
+      <td>16 GB laptops, ARM64 CPU, Android Termux, screenshot audits</td>
     </tr>
     <tr>
       <td><a href="Modelfile"><code>Modelfile</code></a> (<code>cassiusstudio/sentinel-sec</code>)</td>
@@ -250,6 +250,8 @@ python -m sentinel_sec learn https://github.com/org/repo --skill custom-sec --do
 python -m sentinel_sec learn ./internal-playbooks.md --skill soc-ops --domain triage --no-embed
 python -m sentinel_sec skills list
 python -m sentinel_sec ask --skill soc-ops "How should we isolate a compromised pod?" --fast
+# Ask with screenshot/image vision analysis (runs offline via :fast Gemma 3 4B vision)
+python -m sentinel_sec ask --fast --image screenshot.png "Audit this config screenshot"
 
 # Extras: Deny-by-default OCI seccomp profile, pre-commit git hook, accessible menu
 python -m sentinel_sec gen-seccomp --out seccomp.json

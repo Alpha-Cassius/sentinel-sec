@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import base64
 import json
+from pathlib import Path
 from typing import Any, Iterator
 
 import requests
@@ -135,14 +137,21 @@ def query_ollama(
     system: str = SYSTEM_AUDIT_PROMPT,
     stream: bool = False,
     timeout: int = 300,
+    images: list[Path] | None = None,
 ) -> str | Iterator[str]:
     """Send a chat request strictly to the local loopback Ollama daemon."""
     host = get_airgapped_ollama_host()
+    user_msg: dict[str, Any] = {"role": "user", "content": prompt}
+    if images:
+        user_msg["images"] = [
+            base64.b64encode(Path(img).read_bytes()).decode("ascii")
+            for img in images
+        ]
     payload = {
         "model": model,
         "messages": [
             {"role": "system", "content": system},
-            {"role": "user", "content": prompt},
+            user_msg,
         ],
         "stream": stream,
         "options": {"temperature": 0.15, "repeat_penalty": 1.1, "num_predict": 768},
@@ -172,14 +181,21 @@ def query_ollama_structured(
     system: str = SYSTEM_AUDIT_PROMPT,
     schema: dict[str, Any] = AUDIT_JSON_SCHEMA,
     timeout: int = 300,
+    images: list[Path] | None = None,
 ) -> dict[str, Any]:
     """Request schema-enforced JSON output from local Ollama (no rambling prose)."""
     host = get_airgapped_ollama_host()
+    user_msg: dict[str, Any] = {"role": "user", "content": prompt}
+    if images:
+        user_msg["images"] = [
+            base64.b64encode(Path(img).read_bytes()).decode("ascii")
+            for img in images
+        ]
     payload = {
         "model": model,
         "messages": [
             {"role": "system", "content": system},
-            {"role": "user", "content": prompt},
+            user_msg,
         ],
         "format": schema,
         "stream": False,

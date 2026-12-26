@@ -393,19 +393,25 @@ def cmd_ask(args: argparse.Namespace) -> int:
                 print(f"### [{c.citation}] {c.title} (score={c.score:.4f})\n{c.content}\n", flush=True)
         return 0
 
+    images = [Path(args.image)] if getattr(args, "image", None) else None
+    active_model = _model_for(args)
+    if images and ":fast" not in active_model:
+        # Vision capability is provided by the multimodal :fast (Gemma 3 4B) edition
+        active_model = f"{MODEL_NAME}:fast"
+
     prompt = build_ask_prompt(q, chunks)
     if fmt == "json":
-        ans = query_ollama_structured(prompt, model=_model_for(args), schema=ASK_JSON_SCHEMA)
+        ans = query_ollama_structured(prompt, model=active_model, schema=ASK_JSON_SCHEMA, images=images)
         ans["citations"] = cites
         print(json.dumps(ans, indent=2), flush=True)
         return 0
     if fmt == "yaml":
-        ans = query_ollama_structured(prompt, model=_model_for(args), schema=ASK_JSON_SCHEMA)
+        ans = query_ollama_structured(prompt, model=active_model, schema=ASK_JSON_SCHEMA, images=images)
         ans["citations"] = cites
         print(yaml.safe_dump(ans, sort_keys=False), flush=True)
         return 0
 
-    for token in query_ollama(prompt, model=_model_for(args), stream=True):
+    for token in query_ollama(prompt, model=active_model, stream=True, images=images):
         print(token, end="", flush=True)
     print()
     return 0
@@ -609,7 +615,8 @@ def build_parser() -> argparse.ArgumentParser:
     ak.add_argument("question", nargs="+")
     ak.add_argument("--domain", choices=["owasp", "docker", "kernel", "triage", "custom"], default=None)
     ak.add_argument("--skill", default=None, help="Restrict retrieval to a user-learned skill name")
-    ak.add_argument("--fast", action="store_true", help="Use fast 4B local model variant")
+    ak.add_argument("--fast", action="store_true", help="Use fast 4B multimodal local model variant")
+    ak.add_argument("--image", default=None, help="Attach screenshot/image for offline vision security analysis")
     ak.add_argument("--no-llm", action="store_true", help="Print retrieved RAG evidence only")
     ak.add_argument("-F", "--format", choices=["md", "json", "yaml"], default=None)
     ak.add_argument("--json", action="store_true")
